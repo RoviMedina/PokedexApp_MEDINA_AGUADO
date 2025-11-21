@@ -1,0 +1,133 @@
+Protein
+Vitamin
+A nutritious drink for Pokemon
++10 Attack EVs
+10000
+5000
+ 
+Iron
+Vitamin
+A nutritious drink for Pokemon
++10 Defense EVs
+10000
+5000
+ 
+Carbos
+Vitamin
+A nutritious drink for Pokemon
++10 Speed EVs
+10000
+5000
+ 
+Rare Candy
+Leveling Item
+A candy that is packed with energy
+Increases level by 1 (stat gain depends on Pokemon's base stats and EVs)
+4800
+2400
+ 
+Health Feather
+Feather
+A feather that slightly increases HP
++1 HP EV
+300
+150
+ 
+Muscle Feather
+Feather
+A feather that slightly increases Attack
++1 Attack EV
+300
+150
+ 
+Resist Feather
+Feather
+A feather that slightly increases Defense
++1 Defense EV
+300
+150
+ 
+Swift Feather
+Feather
+A feather that slightly increases Speed
++1 Speed EV
+300
+150
+ 
+Zinc
+Vitamin
+A nutritious drink for Pokemon
++10 Special Defense EVs
+10000
+5000
+ 
+Fire Stone
+Evolution Stone
+A stone that radiates heat
+Evolves Vulpix into Ninetales
+3000
+1500
+ 
+Water Stone
+Evolution Stone
+A stone with a blue, watery appearance
+Evolves Poliwhirl into Poliwrath
+3000
+1500
+ 
+Thunder Stone
+Evolution Stone
+A stone that sparkles with electricity
+Evolves Pikachu into Raichu
+3000
+1500
+ 
+Leaf Stone
+Evolution Stone
+A stone with a leaf pattern
+Evolves Gloom into Vileplume
+3000
+1500
+ 
+Moon Stone
+Evolution Stone
+A stone that glows faintly in the moonlight
+Evolves Clefairy into Clefable
+3000
+1500
+ 
+Sun Stone
+Evolution Stone
+A stone that glows like the sun
+Evolves Sunkern into Sunflora
+3000
+1500
+ 
+Shiny Stone
+Evolution Stone
+A stone that sparkles brightly
+Evolves Togetic into Togekiss
+3000
+1500
+ 
+Dusk Stone
+Evolution Stone
+A stone that is ominous in appearance
+Evolves Murkrow into Hunchkrow
+3000
+1500
+ 
+Dawn Stone
+Evolution Stone
+A stone that sparkles like the morning sky
+Evolves kirlia into Gallade
+3000
+1500
+ 
+Ice Stone
+Evolution Stone
+A stone that is cold to the touch
+Evolves Darumaka into Darmanitan
+3000
+1500
+ 

@@ -1,0 +1,841 @@
+1
+Kai
+June 14
+Male
+Kanto
+A cool-headed Water-type specialist from Cerulean City, known for swift, tactical battles.
+1000000
+---ITEMS---
+Protein
+Vitamin
+A nutritious drink for Pokemon
++10 Attack EVs
+10000
+5000
+49
+ 
+Iron
+Vitamin
+A nutritious drink for Pokemon
++10 Defense EVs
+10000
+5000
+50
+ 
+Rare Candy
+Leveling Item
+A candy that is packed with energy
+Increases level by 1 (stat gain depends on Pokemon's base stats and EVs)
+4800
+2400
+50
+ 
+Water Stone
+Evolution Stone
+A stone with a blue, watery appearance
+Evolves Poliwhirl into Poliwrath
+3000
+1500
+2
+ 
+Carbos
+Vitamin
+A nutritious drink for Pokemon
++10 Speed EVs
+10000
+5000
+1
+ 
+Health Feather
+Feather
+A feather that slightly increases HP
++1 HP EV
+300
+150
+1
+ 
+Muscle Feather
+Feather
+A feather that slightly increases Attack
++1 Attack EV
+300
+150
+1
+ 
+Resist Feather
+Feather
+A feather that slightly increases Defense
++1 Defense EV
+300
+150
+1
+ 
+Swift Feather
+Feather
+A feather that slightly increases Speed
++1 Speed EV
+300
+150
+1
+ 
+---LINEUP---
+7
+Squirtle
+Water
+None
+1
+0
+8
+16
+44
+48
+65
+43
+Tackle
+It deals damage with no additional effects
+TM
+Normal
+None
+Protect
+Prevents any attacks targeted at the user from striking, for the duration of the turn. It has priority +4 so will activate before most other moves.
+TM
+Normal
+None
+Surf
+Surf deals damage. In double battles it will hit all Pokémon on the field; in triple battles it will hit all adjacent Pokémon. Outside of battle, surf is used to cross water.
+HM
+Water
+None
+Cut
+Deals damage with no additional effect in battle. Outside of battle, cut is used to tear down small trees in your path.
+HM
+Normal
+None
+ 
+8
+Wartortle
+Water
+None
+16
+7
+9
+36
+59
+63
+80
+58
+Tackle
+It deals damage with no additional effects
+TM
+Normal
+None
+Protect
+Prevents any attacks targeted at the user from striking, for the duration of the turn. It has priority +4 so will activate before most other moves.
+TM
+Normal
+None
+ 
+9
+Blastoise
+Water
+None
+36
+8
+0
+0
+79
+83
+100
+78
+Tackle
+It deals damage with no additional effects
+TM
+Normal
+None
+Protect
+Prevents any attacks targeted at the user from striking, for the duration of the turn. It has priority +4 so will activate before most other moves.
+TM
+Normal
+None
+ 
+61
+Poliwhirl
+Water
+None
+16
+60
+62
+0
+65
+65
+65
+90
+Tackle
+It deals damage with no additional effects
+TM
+Normal
+None
+Protect
+Prevents any attacks targeted at the user from striking, for the duration of the turn. It has priority +4 so will activate before most other moves.
+TM
+Normal
+None
+ 
+62
+Poliwrath
+Water
+Fighting
+16
+61
+0
+0
+90
+95
+95
+70
+Tackle
+It deals damage with no additional effects
+TM
+Normal
+None
+Protect
+Prevents any attacks targeted at the user from striking, for the duration of the turn. It has priority +4 so will activate before most other moves.
+TM
+Normal
+None
+ 
+---STORAGE---
+1
+Bulbasaur
+Grass
+Poison
+1
+0
+2
+16
+45
+49
+49
+45
+Tackle
+It deals damage with no additional effects
+TM
+Normal
+None
+Protect
+Prevents any attacks targeted at the user from striking, for the duration of the turn. It has priority +4 so will activate before most other moves.
+TM
+Normal
+None
+ 
+2
+Ivysaur
+Grass
+Poison
+16
+1
+3
+32
+60
+62
+63
+60
+Tackle
+It deals damage with no additional effects
+TM
+Normal
+None
+Protect
+Prevents any attacks targeted at the user from striking, for the duration of the turn. It has priority +4 so will activate before most other moves.
+TM
+Normal
+None
+ 
+3
+Venusaur
+Grass
+Poison
+32
+2
+0
+0
+80
+82
+83
+80
+Tackle
+It deals damage with no additional effects
+TM
+Normal
+None
+Protect
+Prevents any attacks targeted at the user from striking, for the duration of the turn. It has priority +4 so will activate before most other moves.
+TM
+Normal
+None
+ 
+4
+Charmander
+Fire
+None
+1
+0
+5
+16
+39
+52
+43
+65
+Tackle
+It deals damage with no additional effects
+TM
+Normal
+None
+Protect
+Prevents any attacks targeted at the user from striking, for the duration of the turn. It has priority +4 so will activate before most other moves.
+TM
+Normal
+None
+ 
+5
+Charmeleon
+Fire
+None
+16
+4
+6
+36
+58
+64
+58
+80
+Tackle
+It deals damage with no additional effects
+TM
+Normal
+None
+Protect
+Prevents any attacks targeted at the user from striking, for the duration of the turn. It has priority +4 so will activate before most other moves.
+TM
+Normal
+None
+ 
+---END---
+2
+Mira
+February 27
+Female
+Kalos
+A bubbly Fairy-type trainer who bonds with her Pokémon through dance and music.
+1000000
+---ITEMS---
+Protein
+Vitamin
+A nutritious drink for Pokemon
++10 Attack EVs
+10000
+5000
+49
+ 
+Iron
+Vitamin
+A nutritious drink for Pokemon
++10 Defense EVs
+10000
+5000
+50
+ 
+Rare Candy
+Leveling Item
+A candy that is packed with energy
+Increases level by 1 (stat gain depends on Pokemon's base stats and EVs)
+4800
+2400
+50
+ 
+Moon Stone
+Evolution Stone
+A stone that glows faintly in the moonlight
+Evolves Clefairy into Clefable
+3000
+1500
+1
+ 
+Carbos
+Vitamin
+A nutritious drink for Pokemon
++10 Speed EVs
+10000
+5000
+1
+ 
+Health Feather
+Feather
+A feather that slightly increases HP
++1 HP EV
+300
+150
+1
+ 
+Muscle Feather
+Feather
+A feather that slightly increases Attack
++1 Attack EV
+300
+150
+1
+ 
+Resist Feather
+Feather
+A feather that slightly increases Defense
++1 Defense EV
+300
+150
+1
+ 
+Swift Feather
+Feather
+A feather that slightly increases Speed
++1 Speed EV
+300
+150
+1
+ 
+Zinc
+Vitamin
+A nutritious drink for Pokemon
++10 Special Defense EVs
+10000
+5000
+1
+ 
+---LINEUP---
+35
+Clefairy
+Fairy
+None
+1
+0
+36
+0
+70
+45
+48
+35
+Tackle
+It deals damage with no additional effects
+TM
+Normal
+None
+Protect
+Prevents any attacks targeted at the user from striking, for the duration of the turn. It has priority +4 so will activate before most other moves.
+TM
+Normal
+None
+ 
+36
+Clefable
+Fairy
+None
+1
+35
+0
+0
+95
+70
+73
+60
+Tackle
+It deals damage with no additional effects
+TM
+Normal
+None
+Protect
+Prevents any attacks targeted at the user from striking, for the duration of the turn. It has priority +4 so will activate before most other moves.
+TM
+Normal
+None
+ 
+6
+Charizard
+Fire
+Flying
+36
+5
+0
+0
+78
+84
+78
+100
+Tackle
+It deals damage with no additional effects
+TM
+Normal
+None
+Protect
+Prevents any attacks targeted at the user from striking, for the duration of the turn. It has priority +4 so will activate before most other moves.
+TM
+Normal
+None
+ 
+7
+Squirtle
+Water
+None
+1
+0
+8
+16
+44
+48
+65
+43
+Tackle
+It deals damage with no additional effects
+TM
+Normal
+None
+Protect
+Prevents any attacks targeted at the user from striking, for the duration of the turn. It has priority +4 so will activate before most other moves.
+TM
+Normal
+None
+ 
+8
+Wartortle
+Water
+None
+16
+7
+9
+36
+59
+63
+80
+58
+Tackle
+It deals damage with no additional effects
+TM
+Normal
+None
+Protect
+Prevents any attacks targeted at the user from striking, for the duration of the turn. It has priority +4 so will activate before most other moves.
+TM
+Normal
+None
+ 
+9
+Blastoise
+Water
+None
+36
+8
+0
+0
+79
+83
+100
+78
+Tackle
+It deals damage with no additional effects
+TM
+Normal
+None
+Protect
+Prevents any attacks targeted at the user from striking, for the duration of the turn. It has priority +4 so will activate before most other moves.
+TM
+Normal
+None
+ 
+---STORAGE---
+1
+Bulbasaur
+Grass
+Poison
+1
+0
+2
+16
+45
+49
+49
+45
+Tackle
+It deals damage with no additional effects
+TM
+Normal
+None
+Protect
+Prevents any attacks targeted at the user from striking, for the duration of the turn. It has priority +4 so will activate before most other moves.
+TM
+Normal
+None
+ 
+---END---
+3
+Jax
+August 9
+Male
+Hoenn
+A fiery Gym dropout turned Fire-type brawler, battling with pure instinct.
+1000000
+---ITEMS---
+Protein
+Vitamin
+A nutritious drink for Pokemon
++10 Attack EVs
+10000
+5000
+49
+ 
+Iron
+Vitamin
+A nutritious drink for Pokemon
++10 Defense EVs
+10000
+5000
+50
+ 
+Rare Candy
+Leveling Item
+A candy that is packed with energy
+Increases level by 1 (stat gain depends on Pokemon's base stats and EVs)
+4800
+2400
+50
+ 
+Moon Stone
+Evolution Stone
+A stone that glows faintly in the moonlight
+Evolves Clefairy into Clefable
+3000
+1500
+1
+ 
+Fire Stone
+Evolution Stone
+A stone that radiates heat
+Evolves Vulpix into Ninetales
+3000
+1500
+1
+ 
+Carbos
+Vitamin
+A nutritious drink for Pokemon
++10 Speed EVs
+10000
+5000
+1
+ 
+---LINEUP---
+37
+Vulpix
+Fire
+None
+1
+0
+38
+0
+38
+41
+40
+65
+Tackle
+It deals damage with no additional effects
+TM
+Normal
+None
+Protect
+Prevents any attacks targeted at the user from striking, for the duration of the turn. It has priority +4 so will activate before most other moves.
+TM
+Normal
+None
+ 
+---STORAGE---
+1
+Bulbasaur
+Grass
+Poison
+1
+0
+2
+16
+45
+49
+49
+45
+Tackle
+It deals damage with no additional effects
+TM
+Normal
+None
+Protect
+Prevents any attacks targeted at the user from striking, for the duration of the turn. It has priority +4 so will activate before most other moves.
+TM
+Normal
+None
+ 
+2
+Ivysaur
+Grass
+Poison
+16
+1
+3
+32
+60
+62
+63
+60
+Tackle
+It deals damage with no additional effects
+TM
+Normal
+None
+Protect
+Prevents any attacks targeted at the user from striking, for the duration of the turn. It has priority +4 so will activate before most other moves.
+TM
+Normal
+None
+ 
+3
+Venusaur
+Grass
+Poison
+32
+2
+0
+0
+80
+82
+83
+80
+Tackle
+It deals damage with no additional effects
+TM
+Normal
+None
+Protect
+Prevents any attacks targeted at the user from striking, for the duration of the turn. It has priority +4 so will activate before most other moves.
+TM
+Normal
+None
+ 
+4
+Charmander
+Fire
+None
+1
+0
+5
+16
+39
+52
+43
+65
+Tackle
+It deals damage with no additional effects
+TM
+Normal
+None
+Protect
+Prevents any attacks targeted at the user from striking, for the duration of the turn. It has priority +4 so will activate before most other moves.
+TM
+Normal
+None
+ 
+---END---
+4
+Lena
+October 31
+Female
+Sinnoh
+A mysterious Ghost-type trainer who only appears during full moons.
+1000000
+---ITEMS---
+Protein
+Vitamin
+A nutritious drink for Pokemon
++10 Attack EVs
+10000
+5000
+49
+ 
+Iron
+Vitamin
+A nutritious drink for Pokemon
++10 Defense EVs
+10000
+5000
+50
+ 
+Rare Candy
+Leveling Item
+A candy that is packed with energy
+Increases level by 1 (stat gain depends on Pokemon's base stats and EVs)
+4800
+2400
+50
+ 
+---LINEUP---
+430
+Honchkrow
+Dark
+Flying
+1
+198
+0
+0
+100
+125
+52
+71
+Tackle
+It deals damage with no additional effects
+TM
+Normal
+None
+Protect
+Prevents any attacks targeted at the user from striking, for the duration of the turn. It has priority +4 so will activate before most other moves.
+TM
+Normal
+None
+ 
+---STORAGE---
+---END---
+5
+Rye
+December 3
+Female
+Unova
+A tech-savvy Electric-type trainer who programs custom Pokéballs.
+1000000
+---ITEMS---
+---LINEUP---
+81
+Magnemite
+Electric
+Steel
+1
+0
+82
+30
+25
+35
+70
+45
+Tackle
+It deals damage with no additional effects
+TM
+Normal
+None
+Protect
+Prevents any attacks targeted at the user from striking, for the duration of the turn. It has priority +4 so will activate before most other moves.
+TM
+Normal
+None
+ 
+---STORAGE---
+---END---

@@ -1,0 +1,120 @@
+Tackle
+It deals damage with no additional effects
+TM
+Normal
+None
+ 
+Defend
+Prevents any attacks targeted at the user from striking, for the duration of the turn. It has priority +4 so will activate before most other moves.
+TM
+Normal
+None
+ 
+Growl
+Lowers the target's Attack by one stage
+TM
+Normal
+None
+ 
+Vine Whip
+Deals damage with no additional effect
+TM
+Grass
+None
+ 
+Poison Powder
+Causes the target to become poisoned. Poison Pokemon lose 1/8 of their maximum HP each turn
+TM
+Poison
+None
+ 
+Petal Dance
+The user of Petal Dance attacks for 2-3 turns, during which it cannot switch out, and then becomes confused. Confused Pokémon have a 33% chance of hurting themselves each turn, for 1-4 attacking turns (50% chance in Generations 1-6). The damage received is as if the Pokémon attacks itself with a typeless 40 base power Physical attack. If Petal Dance is disrupted (e.g. if the move misses or the user cannot attack due to paralysis) then it will stop and not cause confusion.
+TM
+Grass
+None
+ 
+Scratch
+It deals damage with no additional effects
+TM
+Normal
+None
+ 
+Ember
+Deals damage and has a 10% chance of burning the target
+TM
+Fire
+None
+ 
+Dragon Breath
+Deals damage and has a 30% chance of paralyzing the target
+TM
+Dragon
+None
+ 
+Flamethrower
+Deals damage and has a 10% chance of burning the target
+TM
+Fire
+None
+ 
+Bite
+Deals damage and has a 30% chance of causing the target to flinch (if the target has not yet moved)
+TM
+Dark
+None
+ 
+Water Gun
+Deals damage with no additional effect
+TM
+Water
+None
+ 
+Withdraw
+Raises the user's Defense by one stage
+TM
+Water
+None
+ 
+Rapid Spin
+Deals damage, raises user's speed by one stage, and removes the effects of several 'trap' moves and entry hazards, It fails if the move misses or the target is immune.
+TM
+Normal
+None
+ 
+Water Pulse
+Deals damage and has a 20% chance of confusing the target
+TM
+Water
+None
+ 
+Cut
+Deals damage with no additional effect in battle. Outside of battle, cut is used to tear down small trees in your path.
+HM
+Normal
+None
+ 
+Fly
+The user of Fly will fly up high on the first turn, disappearing from view and becoming invulnerable to most attacks. On the second turn, Fly deals damage. Outside of battle, fly allows you to fly instantly to any PokeCenter you have already visited.
+HM
+Flying
+None
+ 
+Surf
+Surf deals damage. In double battles it will hit all Pokémon on the field; in triple battles it will hit all adjacent Pokémon. Outside of battle, surf is used to cross water.
+HM
+Water
+None
+ 
+Defog
+Lowers opponent's Evasiveness and clears fog.
+HM
+Flying
+None
+ 
+Rock Climb
+Deals damage and has a 20% chance of confusing the target. Outside of battle, rock climb can be used to ascend rocky paths
+HM
+Normal
+None
+ 
